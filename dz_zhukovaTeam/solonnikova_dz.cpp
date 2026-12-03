@@ -1,4 +1,4 @@
-﻿#include "Solonnikova.h"
+﻿#include "solonnikova_dz.h"
 #include <algorithm>
 #include <limits>
 #include <vector>
