@@ -8,6 +8,7 @@
 #include "tests.h"
 
 #include "Mirzabalaev.h"
+#include "Khafizov.h"
 
 
 #include <clocale>
@@ -55,6 +56,7 @@ int main() {
     #endif
 
     // RUN(ваше имя_функции);
+    RUN(Khafizov);
     RUN(Mirzabalaev);
 
     // Если в vs code, то расскомментируйте 
