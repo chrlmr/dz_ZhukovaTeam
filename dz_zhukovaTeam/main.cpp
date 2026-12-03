@@ -8,6 +8,9 @@
 #include "tests.h"
 
 #include "Khafizov.h"
+#include "Mirzabalaev.h"
+#include "solonnikova_dz.h"
+#include "undritsova.h"
 
 
 #include <clocale>
@@ -56,6 +59,9 @@ int main() {
 
     // RUN(ваше имя_функции);
     RUN(Khafizov);
+    RUN(Mirzabalaev);
+    RUN(Solonnikova);
+    RUN(Undritsova);
 
     // Если в vs code, то расскомментируйте 
     //std::cout << "Нажмите enter для продолжения...";

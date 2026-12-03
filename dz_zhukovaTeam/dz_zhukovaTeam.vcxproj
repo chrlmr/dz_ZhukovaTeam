@@ -144,11 +144,17 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="Khafizov.h" />
+    <ClInclude Include="Mirzabalaev.h" />
+    <ClInclude Include="solonnikova_dz.h" />
+    <ClInclude Include="undritsova.h" />
     <ClInclude Include="coins.h" />
     <ClInclude Include="tests.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Khafizov.cpp" />
+    <ClCompile Include="Mirzabalaev.cpp" />
+    <ClCompile Include="solonnikova_dz.cpp" />
+    <ClCompile Include="undritsova.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
