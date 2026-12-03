@@ -7,7 +7,6 @@
 #include "coins.h"
 #include "tests.h"
 
-#include "Mirzabalaev.h"
 #include "Khafizov.h"
 
 
@@ -57,7 +56,6 @@ int main() {
 
     // RUN(ваше имя_функции);
     RUN(Khafizov);
-    RUN(Mirzabalaev);
 
     // Если в vs code, то расскомментируйте 
     //std::cout << "Нажмите enter для продолжения...";

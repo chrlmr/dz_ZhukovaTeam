@@ -15,9 +15,6 @@ std::vector<std::string> testPaths = {
     "test/Khafizov_03.txt",
     "test/Khafizov_04.txt",
     "test/Khafizov_05.txt",
-    "test/Mirzabalaev_average.txt",
-    "test/Mirzabalaev_best.txt",
-    "test/Mirzabalaev_worst.txt",
 };
 
 
