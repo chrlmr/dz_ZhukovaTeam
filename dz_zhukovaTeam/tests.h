@@ -10,7 +10,11 @@ struct TestCase {
 };
 
 std::vector<std::string> testPaths = {
-    // Ваши пути к тестовым данным
+    "test/Khafizov_01.txt",
+    "test/Khafizov_02.txt",
+    "test/Khafizov_03.txt",
+    "test/Khafizov_04.txt",
+    "test/Khafizov_05.txt",
     "test/Mirzabalaev_average.txt",
     "test/Mirzabalaev_best.txt",
     "test/Mirzabalaev_worst.txt",
@@ -64,5 +68,3 @@ std::vector<TestCase> readAllTestCases() {
 
     return result;
 }
-
-
