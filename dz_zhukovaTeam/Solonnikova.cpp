@@ -1,4 +1,4 @@
-﻿#include "Solonnikova.h"
+#include "solonnikova_dz.h"
 #include <algorithm>
 #include <limits>
 #include <vector>
@@ -8,8 +8,7 @@ std::map<int, int> Solonnikova(const std::map<int, int>& coins, int target_sum) 
 
     const int inf = std::numeric_limits<int>::max();
 
-    
-    std::vector<std::pair<int, int>> items;   
+    std::vector<std::pair<int, int>> items;
     for (const auto& [coin, available] : coins) {
         if (coin > 0 && available > 0 && coin <= target_sum)
             items.push_back({ coin, available });
