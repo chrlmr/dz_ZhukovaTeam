@@ -145,12 +145,14 @@
   <ItemGroup>
     <ClInclude Include="coins.h" />
     <ClInclude Include="tests.h" />
+    <ClInclude Include="Nesterkov.h" />
     <ClInclude Include="Mirzabalaev.h" />
     <ClInclude Include="solonnikova_dz.h" />
     <ClInclude Include="undritsova.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Nesterkov.cpp" />
     <ClCompile Include="Mirzabalaev.cpp" />
     <ClCompile Include="solonnikova_dz.cpp" />
     <ClCompile Include="undritsova.cpp" />
