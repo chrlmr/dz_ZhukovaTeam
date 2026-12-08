@@ -9,6 +9,7 @@
 
 #include "coins.h"
 #include "tests.h"
+#include "Nesterkov.h"
 #include "Mirzabalaev.h"
 #include "solonnikova_dz.h"
 #include "undritsova.h"
@@ -100,6 +101,7 @@ int main() {
     }
 
     // RUN(ваше имя_функции);
+    RUN(Nesterkov);
     RUN(Mirzabalaev);
     RUN(Solonnikova);
     RUN(Undritsova);
