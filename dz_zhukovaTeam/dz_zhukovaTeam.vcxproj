@@ -145,16 +145,18 @@
   <ItemGroup>
     <ClInclude Include="coins.h" />
     <ClInclude Include="tests.h" />
+    <ClInclude Include="Khafizov.h" />
     <ClInclude Include="Nesterkov.h" />
     <ClInclude Include="Mirzabalaev.h" />
-    <ClInclude Include="solonnikova_dz.h" />
+    <ClInclude Include="Solonnikova.h" />
     <ClInclude Include="undritsova.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Khafizov.cpp" />
     <ClCompile Include="Nesterkov.cpp" />
     <ClCompile Include="Mirzabalaev.cpp" />
-    <ClCompile Include="solonnikova_dz.cpp" />
+    <ClCompile Include="Solonnikova.cpp" />
     <ClCompile Include="undritsova.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

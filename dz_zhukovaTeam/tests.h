@@ -11,6 +11,11 @@ struct TestCase {
 };
 
 inline const std::vector<std::string> testPaths = {
+    "test/Khafizov_01.txt",
+    "test/Khafizov_02.txt",
+    "test/Khafizov_03.txt",
+    "test/Khafizov_04.txt",
+    "test/Khafizov_05.txt",
     "test/Nesterkov_light.txt",
     "test/Nesterkov_medium.txt",
     "test/Nesterkov_hard.txt",
@@ -43,7 +48,7 @@ inline TestCase readTestCase(const std::string& filepath) {
     int coin_value, coin_count;
 
     file >> std::ws;
-    
+
     while (!file.eof()) {
         if (!(file >> coin_value >> coin_count) || coin_value <= 0 || coin_count < 0 || coins.count(coin_value)) {
             std::cerr << "Ошибка чтения монет: " << filepath << '\n';
