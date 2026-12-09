@@ -9,9 +9,10 @@
 
 #include "coins.h"
 #include "tests.h"
+#include "Khafizov.h"
 #include "Nesterkov.h"
 #include "Mirzabalaev.h"
-#include "solonnikova_dz.h"
+#include "Solonnikova.h"
 #include "undritsova.h"
 
 #ifdef _WIN32
@@ -101,6 +102,7 @@ int main() {
     }
 
     // RUN(ваше имя_функции);
+    RUN(Khafizov);
     RUN(Nesterkov);
     RUN(Mirzabalaev);
     RUN(Solonnikova);
