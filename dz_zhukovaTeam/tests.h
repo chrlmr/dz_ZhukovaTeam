@@ -11,11 +11,9 @@ struct TestCase {
 };
 
 inline const std::vector<std::string> testPaths = {
-    "test/Khafizov_01.txt",
-    "test/Khafizov_02.txt",
-    "test/Khafizov_03.txt",
-    "test/Khafizov_04.txt",
-    "test/Khafizov_05.txt",
+    "test/Khafizov_best.txt",
+    "test/Khafizov_average.txt",
+    "test/Khafizov_worst.txt",
     "test/Nesterkov_light.txt",
     "test/Nesterkov_medium.txt",
     "test/Nesterkov_hard.txt",
